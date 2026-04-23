@@ -1,0 +1,4 @@
+com.example.redapp.test.app-androidTest-0 /Users/prashant/ai-project/RedApp/app/build/generated/res/resValues/androidTest/debug
+com.example.redapp.test.app-mergeDebugAndroidTestResources-1 /Users/prashant/ai-project/RedApp/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.example.redapp.test.app-mergeDebugAndroidTestResources-2 /Users/prashant/ai-project/RedApp/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.example.redapp.test.app-merged_res-3 /Users/prashant/ai-project/RedApp/app/build/intermediates/merged_res/debugAndroidTest

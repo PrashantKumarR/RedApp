@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/aadhaarlogo"
+        android:label="Red App"
+        android:roundIcon="@mipmap/aadhaarlogo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RedApp">
+        
+        <activity
+            android:name=".RedLauncherActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".RedDisplayActivity"
+            android:exported="false"
+            android:taskAffinity="${nucleiTaskId}"
+            android:label="Red Friend View" />
+            
+    </application>
+
+</manifest>
